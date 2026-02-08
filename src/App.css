@@ -1,0 +1,148 @@
+.light {
+  background: #f5f7fb;
+  color: #111;
+  min-height: 100vh;
+}
+
+.dark {
+  background: #0f172a;
+  color: #f8fafc;
+  min-height: 100vh;
+}
+
+.app {
+  padding: 30px;
+  text-align: center;
+}
+
+.top-right {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.theme-toggle {
+  border: none;
+  background: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.title {
+  margin: 10px 0 20px;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.menu button {
+  padding: 10px 22px;
+  border-radius: 20px;
+  border: none;
+  background: #6366f1;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.menu button:hover {
+  opacity: 0.9;
+}
+
+.content {
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  padding: 32px;
+  border-radius: 20px;
+  width: 80%;
+  max-width: 900px;
+  box-sizing: border-box;
+}
+
+.dark .card {
+  background: #1e293b;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.box {
+  background: #eef2ff;
+  padding: 18px;
+  border-radius: 14px;
+  min-width: 180px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.dark .box {
+  background: #334155;
+}
+
+.box h4 {
+  margin: 0 0 8px;
+  font-weight: 500;
+}
+
+input,
+select {
+  width: 80%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.dark input,
+.dark select {
+  background: #0f172a;
+  color: white;
+  border: 1px solid #475569;
+}
+
+button {
+  padding: 12px 25px;
+  border-radius: 10px;
+  border: none;
+  background: #6366f1;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.expense-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.expense-row span {
+  font-size: 15px;
+}
+
+.expense-row button {
+  padding: 6px 12px;
+  font-size: 13px;
+}
